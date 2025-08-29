@@ -1,0 +1,58 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+.venv/
+venv/
+env/
+
+# Environment / Secrets
+.env
+.env.*
+*.env
+
+# Build / Dist
+build/
+dist/
+*.egg-info/
+.eggs/
+.pytest_cache/
+.coverage*
+htmlcov/
+.mypy_cache/
+.pytype/
+.cache/
+
+# Jupyter / Notebooks
+.ipynb_checkpoints/
+notebooks/.ipynb_checkpoints/
+
+# Streamlit
+.streamlit/
+
+# Logs
+logs/
+*.log
+
+# Data artifacts (keep raw CSVs, ignore generated outputs)
+data/processed/
+data/index/
+*.index
+
+# Parquet & large intermediates (optional: un-comment to ignore all parquet)
+# *.parquet
+
+# Node (if any submodules use it)
+node_modules/
+
+# OS-specific
+desktop.ini
